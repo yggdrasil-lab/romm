@@ -83,6 +83,9 @@ services:
       internal:
         aliases:
           - romm-db
+      aether-net:
+        aliases:
+          - romm-db
     environment:
       - MARIADB_DATABASE=romm
       - MARIADB_USER=romm
